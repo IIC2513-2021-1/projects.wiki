@@ -1,5 +1,5 @@
 # Windows Subsystem for Linux
-Otra opción (no tan recomendada) es usar Windows Subsystem for Linux (o WSL). Esta es una capa de compatibilidad para "correr" un ambiente de desarrollo basado en alguna distribución de Linux disponible para WSL.
+Otra opción es usar Windows Subsystem for Linux (o WSL). Esta es una capa de compatibilidad para "correr" un ambiente de desarrollo basado en alguna distribución de Linux disponible para WSL.
 
 Si bien para este método hemos hecho algunas pruebas, y un proyecto utilizando el "template" del curso ha logrado correr de manera correcta, no sabemos cómo se comportaría en un proyecto a gran escala, por lo que no podemos asegurar que es un método que va a funcionar de manera esperada.
 
@@ -7,7 +7,7 @@ De todos modos, a pesar de no ser el método que recomendamos, algunos tips para
 - Utilizar [WSL 2](https://docs.microsoft.com/en-us/windows/wsl/wsl2-index) (Disponible desde la Build 19041 de Windows 10 (actualización de Mayo 2020)).
 	- Ya que presenta notables mejorías frente a la versión anterior, siendo una la utilización del kernel completo de Linux.
 - La versión de [Ubuntu 20.04](https://www.microsoft.com/es-ad/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab) (Disponible en la Microsoft Store).
-	- Es la versión más nueva de Ubuntu y además con un soporte a largo plazo.
+	- Ya que es una versión con soporte a largo plazo, por lo que presenta principalmente actualizaciones de seguridad.
 - Utilizar la nueva [Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab) de Windows.
 	- Ofrece algunas opciones útiles como abrir multiples pestañas de WSL.
 - Guardar el proyecto en un directorio "nativo" de WSL, como por ejemplo en ```/home/<user>```.
